@@ -3,7 +3,7 @@ function stageShot(name) {
   if (name === 'play' || name === 'end') {
     useHotspot(world, 0, 0);
     useHotspot(world, 1, 0);
-    world.focus = -1;
+    if (name === 'play') world.focus = 2;
   }
   if (name === 'end') {
     useHotspot(world, 2, 0);
